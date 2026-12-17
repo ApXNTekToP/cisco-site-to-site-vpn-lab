@@ -5,7 +5,7 @@
 Исходные требования: [TASK.md](TASK.md).
 
 ## 1. Топология
-[Сетевая топология](docs/topology.png)
+![Сетевая топология](docs/topology.png)
 
 ```text
 PC1 (VLAN 3) ─┐
